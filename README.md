@@ -1,21 +1,24 @@
 # Hi 👋, I'm Uttam Kumar Mandal
-### 🔭 Full-Stack & AI Engineer in the making | Building multi-tenant SaaS & RAG apps
+### 🔭 Full-Stack AI Engineer | I build & deploy AI agents, RAG & automation systems for businesses | TypeScript, Python, Next.js, NestJS, LangGraph, Docker
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2F81F7&width=600&lines=Full-Stack+Developer;AI+Engineering+%7C+RAG+%26+Agents;TypeScript+%E2%80%A2+Next.js+%E2%80%A2+PostgreSQL)](https://git.io/typing-svg)
 
 ---
 
 ## 👨‍💻 About Me
-Senior Full-Stack Software Engineer · Dhaka, Bangladesh 🇧🇩
+I am a Full-Stack and AI Engineer focused on designing and delivering scalable, production-ready software with **TypeScript** and **Python**. My work spans the full lifecycle: relational database design, secure REST APIs, modern React/Next.js interfaces, containerized deployment with CI/CD, and AI-driven features built on retrieval-augmented generation (RAG) and agent workflows.
 
-I design and ship production-grade web platforms and AI-powered systems with a focus on type safety, scalable architecture, and operational reliability. My work spans the full stack — from PostgreSQL schema design and multi-tenant backend APIs through to Next.js frontends and Docker-based deployment pipelines — with a growing specialization in LLM applications, RAG, and agentic systems.
+I am currently completing an intensive program in **Software Development with AI Engineering**, where I build multi-tenant SaaS applications with role-based access control, workspace isolation, and intelligent knowledge assistants. I also bring a background in **AI automation**, and I care about clean architecture, maintainability, and measurable business value.
 
-"Be the software developer AI can't easily replace." — I build systems where the value is in the architecture, the trade-offs, and the engineering judgment, not the boilerplate.
+- 🏗️ **Currently building:** Multi-tenant SaaS platform with an integrated AI knowledge assistant
+- 🌱 **Currently deepening:** LangGraph, multi-agent systems, and AWS cloud deployment
+- 🧰 **Core strengths:** TypeScript, Python, Node.js/Express, PostgreSQL schema design, Next.js, Docker
+- 🎯 **Open to:** Full-Stack, Backend, and AI Engineer opportunities
+- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/uttamaiautomation) · [datashilpo2@gmail.com](mailto:datashilpo2@gmail.com)
 
-Currently open to senior full-stack and AI engineering roles, contract engagements, and technical consulting.
+---
 
 ## 🧭 Engineering Philosophy
-
 I treat software as a long-term liability before it is an asset. Every decision — from the shape of a type to the layout of a service boundary — is made with maintenance, observability, and team velocity in mind.
 
 - **Type safety as a contract.** TypeScript end-to-end, Zod at the boundaries, Drizzle for typed database access. The compiler should catch what code review might miss.
@@ -25,73 +28,25 @@ I treat software as a long-term liability before it is an asset. Every decision 
 - **AI as an engineering discipline.** LLM features are evaluated, costed, and bounded — not demoed and forgotten. Guardrails, streaming, and observability ship with the first prompt.
 
 ---
-
 ## 🛠️ Tech Stack
 
-> Logos rendered via [skillicons.dev](https://skillicons.dev) and [simpleicons.org](https://simpleicons.org). Hover the rendered page to see names.
+Languages & Frontend
 
-### **Languages**
+<p> <img src="https://skillicons.dev/icons?i=py,ts,js,nextjs,react,tailwind" alt="Languages and Frontend" /> </p>
 
-<img src="https://skillicons.dev/icons?i=py,ts,js" height="40" alt="Python, TypeScript, JavaScript" />
-&nbsp;
-<img src="https://cdn.simpleicons.org/postgresql/4169E1" height="40" alt="SQL (PostgreSQL)" title="SQL" />
+Backend & Database
 
-### **Frontend**
+<p> <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,redis" alt="Backend and Database" /> <img src="https://cdn.simpleicons.org/drizzle/C5F74F" height="48" alt="Drizzle ORM" title="Drizzle ORM" /> <img src="https://cdn.simpleicons.org/zod/3E67B1" height="48" alt="Zod" title="Zod" /> </p>
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind" height="40" alt="Next.js, React, Tailwind CSS" />
-&nbsp;
-<img src="https://cdn.simpleicons.org/shadcnui/000000" height="40" alt="shadcn/ui" title="shadcn/ui" />
+AI Engineering
 
-### **Backend**
+<p> <img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="48" alt="LangChain / LangGraph" title="LangChain / LangGraph" /> </p>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs" height="40" alt="Node.js, Express, NestJS" />
-&nbsp;
-<img src="https://cdn.simpleicons.org/drizzle/C5F74F" height="40" alt="Drizzle ORM" title="Drizzle ORM" />
-&nbsp;
-<img src="https://cdn.simpleicons.org/zod/3E67B1" height="40" alt="Zod" title="Zod" />
+DevOps & Tools
 
-### **Database & Storage**
+<p> <img src="https://skillicons.dev/icons?i=docker,nginx,githubactions,aws,vercel,git,postman,vscode" alt="DevOps and Tools" /> </p>
 
-<img src="https://skillicons.dev/icons?i=postgres,redis" height="40" alt="PostgreSQL, Redis" />
-&nbsp;
-<img src="https://cdn.simpleicons.org/pgvector/4169E1" height="40" alt="pgvector" title="pgvector" />
-
-### **AI / LLM Engineering**
-
-<img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="40" alt="LangChain" title="LangChain" />
-&nbsp;
-<img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="40" alt="LangGraph" title="LangGraph" />
-&nbsp;
-<img src="https://cdn.simpleicons.org/openai/412991" height="40" alt="OpenAI" title="OpenAI" />
-&nbsp;
-<img src="https://cdn.simpleicons.org/probot/FF6F00" height="40" alt="RAG" title="RAG" />
-
-### **DevOps, Infra & Deployment**
-
-<img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,vercel,aws" height="40" alt="Docker, GitHub Actions, Nginx, Vercel, AWS" />
-
-### **Tooling & Quality**
-
-<img src="https://skillicons.dev/icons?i=vitest,postman,git,vscode" height="40" alt="Vitest, Postman, Git, VS Code" />
-
----
-
-## 🎯 Areas of Expertise
-
-| Domain | What I deliver |
-| :--- | :--- |
-| **Multi-Tenant SaaS Architecture** | Workspace isolation, RBAC, tenant-scoped data access, subscription-aware feature gating. |
-| **Type-Safe Backend Engineering** | Layered Express/NestJS APIs, Zod validation at boundaries, centralized error handling, structured logging, OpenAPI-ready contracts. |
-| **Polyglot Scripting & Automation** | Python for data tooling, scripting, glue code, and LLM/AI prototyping alongside the TypeScript production stack. |
-| **Database Design & Performance** | Normalized schemas to 3NF+, ER modeling, indexing strategy, `EXPLAIN ANALYZE`-driven optimization, query tuning on PostgreSQL. |
-| **Production AI Systems** | RAG pipelines over pgvector, streaming LLM responses, LangGraph agents with tool-calling and guardrails, cost & latency evaluation. |
-| **DevOps & Reliability** | Dockerized multi-container apps, GitHub Actions CI/CD, Nginx reverse proxy, VPS & AWS deployment, secrets management. |
-| **Frontend Architecture** | Next.js App Router, server components, TanStack Query/Table, design tokens, accessibility, performance budgets. |
-
----
-
-## 🚀 Shipped Work
-
+## 🚀 Featured Projects
 A selection of production-grade systems. Each repository is documented with architecture diagrams, deployment guides, and live demos.
 
 | Project | Description | Stack | Repo | Live |
@@ -105,12 +60,9 @@ A selection of production-grade systems. Each repository is documented with arch
 | 🗄️ **Database Design Case Study** | ER modeling, normalization 1NF→3NF+, indexing, and `EXPLAIN ANALYZE` walkthroughs. | PostgreSQL · dbdiagram.io | [<repo>](https://github.com/&lt;your-github-username&gt;/db-design-case-study) | — |
 | 🔧 **Raw Node.js Notes API** | HTTP server with no framework — `http`, `fs`, `path` only; layered file-based storage. | Node.js | [<repo>](https://github.com/&lt;your-github-username&gt;/raw-node-notes-api) | — |
 
-> Replace `<repo>` and `demo` links with your real URLs. Repositories without a live demo can keep the cell as `—`.
-
 ---
 
 ## 📐 How I Work
-
 - **Specification before code.** I write the contract — types, endpoints, error cases — before the implementation. Ambiguity is resolved in Markdown, not in the codebase.
 - **Small, reviewable changes.** Conventional Commits, short-lived feature branches, and PRs that describe *why* a change was made, not just *what* changed.
 - **Tests at the seams.** Unit tests for pure logic, integration tests for API boundaries, and `EXPLAIN ANALYZE` for anything that touches the database.
@@ -119,8 +71,20 @@ A selection of production-grade systems. Each repository is documented with arch
 
 ---
 
-## 💻 Profile in Code
+## 🎯 Areas of Expertise
+| Domain | What I deliver |
+| :--- | :--- |
+| **Multi-Tenant SaaS Architecture** | Workspace isolation, RBAC, tenant-scoped data access, subscription-aware feature gating. |
+| **Type-Safe Backend Engineering** | Layered Express/NestJS APIs, Zod validation at boundaries, centralized error handling, structured logging, OpenAPI-ready contracts. |
+| **Polyglot Scripting & Automation** | Python for data tooling, scripting, glue code, and LLM/AI prototyping alongside the TypeScript production stack. |
+| **Database Design & Performance** | Normalized schemas to 3NF+, ER modeling, indexing strategy, `EXPLAIN ANALYZE`-driven optimization, query tuning on PostgreSQL. |
+| **Production AI Systems** | RAG pipelines over pgvector, streaming LLM responses, LangGraph agents with tool-calling and guardrails, cost & latency evaluation. |
+| **DevOps & Reliability** | Dockerized multi-container apps, GitHub Actions CI/CD, Nginx reverse proxy, VPS & AWS deployment, secrets management. |
+| **Frontend Architecture** | Next.js App Router, server components, TanStack Query/Table, design tokens, accessibility, performance budgets. |
 
+---
+
+## 💻 Profile in Code
 ```typescript
 type Engineer = {
   name: string;
@@ -133,7 +97,7 @@ type Engineer = {
 };
 
 const engineer: Engineer = {
-  name: "<YOUR NAME>",
+  name: "<Uttam Kumar Mandal>",
   role: "Senior Full-Stack Software Engineer",
   location: "Dhaka, Bangladesh",
   languages: ["TypeScript", "JavaScript", "Python", "SQL"],
@@ -159,25 +123,21 @@ export default engineer;
 
 ---
 
-## 🌐 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/&lt;your-profile&gt;)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://&lt;your-portfolio&gt;)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:&lt;your-email&gt;@example.com)
-[![X / Twitter](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/&lt;your-handle&gt;)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/&lt;your-github-username&gt;)
+## 🌐 Connect With Me
 
-**Email:** &lt;your-email&gt;@example.com · **Location:** Dhaka, Bangladesh · **Timezone:** GMT+6 (UTC+6)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/uttamaiautomation)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:datashilpo2@gmail.com)
 
 ---
 
+## 📊 GitHub Stats
 
-### Thanks for stopping by.
+| GitHub Stats | Most Used Languages |
+| :---: | :---: |
+| ![GitHub stats](https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=default) | ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=your-github-username&layout=compact&theme=default) |
 
-<p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=37DCF2&center=true&vCenter=true&multiline=true&repeat=false&width=560&lines=Architecture+over+framework.;Production-first%2C+always.;Type+safety+as+a+contract." alt="Footer Typing" />
-</p>
+---
 
-<sub>© <Uttam Kumar Mandal> · Built with intention, not templates · Last updated: 2026-11-22</sub>
+![Profile views](https://komarev.com/ghpvc/?username=your-github-username&style=flat-square)
 
-</div>
